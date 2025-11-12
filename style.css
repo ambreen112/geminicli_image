@@ -1,0 +1,85 @@
+body {
+    font-family: sans-serif;
+    color: white;
+    background: linear-gradient(to bottom, #8e44ad, #3498db);
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.buttons button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.signup {
+    background-color: #9b59b6;
+    color: white;
+}
+
+.login {
+    background-color: white;
+    color: black;
+}
+
+main {
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 80px;
+    margin: 0;
+}
+
+p {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.cta-buttons button {
+    border: 1px solid white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0 10px;
+}
+
+.start-designing {
+    background-color: white;
+    color: black;
+}
+
+.explore-launches {
+    background-color: #34495e;
+    color: white;
+    border: none;
+}
